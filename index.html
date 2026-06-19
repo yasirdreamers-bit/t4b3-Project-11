@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Voice Selfie App</title>
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/webcamjs/1.0.26/webcam.js"></script>
+</head>
+<body class="container text-center">
+	<h1>Voice Selfie App</h1>
+	<img src="selfie1.gif" width="20%" class="rounded-circle">
+	<hr>
+
+	<h4>Say "my selfie please"</h4>
+	<br>
+	<p>Your Voice Output</p>
+
+	<textarea cols="40" rows="4" id="box"></textarea>
+	<br>
+
+	<button class="btn btn-outline-danger" onclick="startRec()">Start</button>
+	<br>
+	<p>Press the "start" button to voice input</p>
+
+	<br><br>
+
+	<h3>Your Webcam</h3>
+
+<center>
+	<div style="height: 340px; width: 480px;" id="camera"></div>
+</center>
+
+<center>
+	<br><br><br><br>
+	<h2 id="chead"></h2>
+	<div style="height: 340px; width: 480px;" id="pic"></div>
+</center>
+
+<br><br><br><br><br><br><br><br><br><br><br><br>
+	<script src="main.js"></script>
+</body>
+</html>
+
